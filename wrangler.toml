@@ -1,0 +1,15 @@
+name = "bcc-blocked-page"
+main = "src/index.js"
+compatibility_date = "2024-12-01"
+
+# Optional: Set custom domain after deployment
+# routes = [
+#   { pattern = "blocked.yourdomain.com", custom_domain = true }
+# ]
+
+# Worker configuration
+[env.production]
+name = "bcc-blocked-page"
+
+[env.staging]
+name = "bcc-blocked-page-staging"

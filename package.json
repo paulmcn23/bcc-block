@@ -1,0 +1,23 @@
+{
+  "name": "bcc-blocked-page",
+  "version": "1.0.0",
+  "description": "Birmingham City Council - Access Blocked Page for Cloudflare Gateway",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "deploy-staging": "wrangler deploy --env staging"
+  },
+  "keywords": [
+    "cloudflare",
+    "worker",
+    "birmingham-city-council",
+    "blocked-page",
+    "web-filtering"
+  ],
+  "author": "Birmingham City Council",
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  }
+}
